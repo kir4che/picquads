@@ -4,7 +4,7 @@ import {
   CanvasContext,
   StateContext,
   ActionContext,
-} from '../contexts/cameraContexts';
+} from '../contexts/CameraProvider';
 import type {
   CanvasContextValue,
   CameraStateContextValue,

@@ -1,4 +1,5 @@
 import {
+  createContext,
   useRef,
   useReducer,
   useCallback,
@@ -16,7 +17,6 @@ import {
   CameraStateContextValue,
   CameraActionContextValue,
 } from '../types/camera';
-import { CanvasContext, StateContext, ActionContext } from './cameraContexts';
 import { Frame } from '../configs/frame';
 import { useAlert } from '../hooks/useAlert';
 import {
@@ -27,6 +27,12 @@ import {
   playShutterSound,
   playCompleteSound,
 } from '../utils/audio';
+
+export const CanvasContext = createContext<CanvasContextValue | null>(null);
+export const StateContext = createContext<CameraStateContextValue | null>(null);
+export const ActionContext = createContext<CameraActionContextValue | null>(
+  null
+);
 
 const PRIMARY_VIDEO_WIDTH = 1335;
 const PRIMARY_VIDEO_HEIGHT = 894;
